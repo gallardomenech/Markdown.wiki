@@ -1,0 +1,1 @@
+http://media.pypgamers.com/playhs/cartas/es/213.png
