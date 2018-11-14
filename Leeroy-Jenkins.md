@@ -1,0 +1,1 @@
+![](http://media.pypgamers.com/playhs/cartas/es/oro/279.png)
